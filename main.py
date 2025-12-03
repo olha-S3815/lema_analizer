@@ -22,9 +22,6 @@ class MorphAnalyzer:
         return [self.analyze_word(w) for w in words]
 
     def run_tests(self):
-        """
-        Аналізує всі тестові тексти та повертає результати у словнику
-        """
         results = {}
         for idx, text in enumerate(test_texts, 1):
             results[f"Тест {idx}"] = self.analyze_text(text)
